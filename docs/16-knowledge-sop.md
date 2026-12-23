@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-WB-04
 title: "专业知识生产、会审、交班与持续更新作业规范"
-version: "0.5"
+version: "0.6"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

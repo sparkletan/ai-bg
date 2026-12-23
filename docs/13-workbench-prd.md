@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-WB-01
 title: "四岗人机协同工作台产品需求书"
-version: "0.5"
+version: "0.6"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23
@@ -14,6 +14,8 @@ source_refs: "07-matrix.md, 08-knowledge-prd.md, 09-knowledge-architecture.md, 1
 ---
 
 # 四岗人机协同工作台产品需求书
+
+**本册保留原案作交接与份额回归。** 本轮主要演示改用[热粥、馒头和整餐供给](25-staple-case.md)，与原案的个人事实和测量分别保存。
 
 [总目录](README.md) · [工作台需求](13-workbench-prd.md) · [工作台架构](14-workbench-architecture.md) · [四岗推演](15-roles-simulation.md) · [作业规范](16-knowledge-sop.md) · [人员与投入](17-staffing-cost.md)
 

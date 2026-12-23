@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-KE-03
 title: "王阿姨 42 天 · 十类专业知识的人机协同推演"
-version: "0.5"
+version: "0.6"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23
@@ -14,6 +14,8 @@ source_refs: "03-knowledge.md, 06-review.md, 07-matrix.md"
 ---
 
 # 王阿姨 42 天 · 十类专业知识的人机协同推演
+
+**本册保留原案作交接与份额回归。** 本轮主要演示改用[热粥、馒头和整餐供给](25-staple-case.md)，与原案的个人事实和测量分别保存。
 
 [总体规划目录](README.md) · [平台需求](08-knowledge-prd.md) · [平台架构](09-knowledge-architecture.md) · [十库推演](10-library-walkthroughs.md) · [专项排期](11-knowledge-plan.md) · [专项验证](12-knowledge-validation.md)
 
