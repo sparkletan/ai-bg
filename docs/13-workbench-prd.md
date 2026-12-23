@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-WB-01
 title: "四岗人机协同工作台产品需求书"
-version: "0.6"
+version: "0.7"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

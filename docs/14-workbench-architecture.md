@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-WB-02
 title: "人机协同工作台架构与审签设计"
-version: "0.6"
+version: "0.7"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

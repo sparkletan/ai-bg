@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-KR-01
 title: "专业知识表达规范与最小知识单元"
-version: "0.6"
+version: "0.7"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-PM-00
 title: "HCN 369+N 专业知识工程与 AI 专业推理工作流研究"
-version: "0.6"
+version: "0.7"
 date: 2026-12-22
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23
@@ -15,13 +15,19 @@ source_refs: "docs/06-review.md"
 
 # HCN 369+N 专业知识工程与 AI 专业推理工作流研究
 
-**V0.6 · 2026-12-23 · 产品与架构规划，实施未启动**
+**V0.7 · 2026-12-23 · 产品与架构规划，实施未启动**
 
 [进入规划目录](docs/README.md)　·　[产品需求书](docs/01-prd.md)　·　[总体架构](docs/02-architecture.md)　·　[人机协同计划](docs/05-plan.md)
 
 AI-BG 面向健康管理师及其协作专业岗。产品要帮助他们在每次服务中判断还缺哪项事实、为什么要问、何时应暂停、谁来接手、怎样知道长者实际做到了什么。十类知识、六维选择、专业审签和独立评测共同支撑一个人的持续服务。王阿姨的 42 天合成案例用于解释和验收。
 
-**这次请先看王阿姨的主食。** 同样一碗热粥，放米量、实际吃下的份量、同餐馒头和其他食物都会改变判断。先核进食和餐药安全，再看何时可以复算、为什么不能凭一条高读数就把主食减半。
+**这次从王阿姨的早餐走到一整天。** 当她说“那我把馒头停了吧”，先核当下安全、进餐困难和专业意见。再看减少、换搭配和重新分配会怎样改变每顿及全日供给。只有实际吃下的才能计入摄入。
+
+[老年二型糖尿病营养研究总览](docs/26-nutrition-study.md) · [需求评估](docs/27-nutrition-assessment.md) · [主食分配与复算](docs/28-staple-allocation.md) · [家庭实吃](docs/29-family-meals.md)
+
+[个人备选和岗位对话](docs/30-personalized-options.md) · [42 天营养复访](docs/31-nutrition-42d.md) · [专业推理与 18 条验收细目](docs/32-nutrition-reasoning.md)
+
+本轮细化既有需求，原案与虚拟试算分开。原排程保留供比较，新增专业核算与审阅负担仍需首轮校时。
 
 [早餐主食与一日安排](docs/25-staple-case.md) · [六项研究与最小主张](docs/18-knowledge-unit.md) · [42 天一人一策](docs/23-personalized-care.md) · [十库与 40 个选题](docs/24-library-spec.md)
 
