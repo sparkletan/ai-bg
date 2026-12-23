@@ -10,8 +10,8 @@ owner: "产品经理"
 purpose: "范围与决策入口"
 status: "研究范围已冻结，目标规划待各责任方确认，实施未启动"
 source_of_truth: false
-source_refs: "a1e045e，docs/06-review.md F01、F02"
-related_code: "两仓静态线索见审查记录，未改代码"
+source_refs: "a1e045e，docs/06-review.md F01、F02、F03"
+related_code: "本机静态证据见专业知识工程总体方案，未改代码"
 interfaces: "docs/interfaces.csv，拟议契约"
 ---
 
@@ -21,7 +21,15 @@ interfaces: "docs/interfaces.csv，拟议契约"
 
 [规划目录](docs/README.md) · [范围决定与证据](docs/06-review.md) · [产品需求](docs/01-prd.md) · [架构设计](docs/02-architecture.md) · [验证与决策](docs/04-evaluation.md)
 
+## 本轮决策入口
+
+[HCN 369+N专业知识工程平台与AI专业推理引擎总体建设方案](docs/engineering-overview.md) · [王阿姨逐日推演](docs/engineering-field.md) · [四线并行计划](docs/05-plan.md)
+
+**建议让学术生产准备、架构核验和运营验收并行。** 十个知识域同时定责任人。第一批围绕接手、复访和关键安全情境核五组判断。专业工作台优先扩展现有入口，规则包首选在 HCN 内运行。资料发布与专业准用分开。该方案尚未启动实施。
+
 ## 当前核验结论
+
+本轮采用用户指定的[本机 GDP 和 AI 中台代码](docs/engineering-reuse.md)。下述首次调查保留为历史证据。线上实际构建、权限和岗位时段仍待确认。
 
 **Gate-0 暂不放行实际集成。** dev4 现场核到的两项 HCN 运行服务分别用于经营测算和合成案例复核。目标 GDP 两仓源码可定位，尚缺生产部署映射、实际控制和隔离证据以及岗位排期。七项生产化缺口逐项有结论，现有证据可签生产闭环为 0/7，实际完成数量待核。
 

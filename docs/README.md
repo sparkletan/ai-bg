@@ -10,14 +10,29 @@ owner: "产品经理"
 purpose: "唯一规划目录及研究底稿定位"
 status: "研究范围已冻结，目标规划待各责任方确认，实施未启动"
 source_of_truth: false
-source_refs: "a1e045e，06-review.md F01、F02"
-related_code: "两仓静态线索见审查记录，未改代码"
+source_refs: "a1e045e，06-review.md F01、F02、F03"
+related_code: "本机静态证据见专业知识工程总体方案，未改代码"
 interfaces: "interfaces.csv，拟议契约"
 ---
 
 # AI-BG 全局规划与冻结研究目录
 
 **研究范围冻结于 V0.13，基准提交 `a1e045e`。** [决策摘要](../README.md) · [正式范围记录](06-review.md)。本目录是 AI-BG 产品规划唯一入口，继续使用同一主分支。当前目标设计待业务、专业与技术责任方确认。本轮无开发、数据接入或试验授权。
+
+## 本轮阅读入口　专业知识工程平台与 AI 专业推理引擎
+
+先读[总体建设方案](engineering-overview.md)，再按岗位查下表。这里是 V0.13 主规划的设计明细。涉及正式要求时以 01～05 主文件为准，冻结资料供回溯。
+
+|议题|详细方案|主文件|
+|---|---|---|
+|Q1 当前系统继承、改造和新增|[本机三份工作树与七项缺口](engineering-reuse.md)|[02 系统边界](02-architecture.md)|
+|Q2 学术团队怎样开始|[十域岗位与五组判断卡](engineering-production.md)|[03 知识总则](03-knowledge.md)|
+|Q3 专业 Web 工作台|[七个视图与跨科会审](engineering-workbench.md)|[01 整体 PRD](01-prd.md)|
+|Q4 图谱与专业规则|[对象、关系、六条规则与撤销](engineering-graph.md)|[02 证据合同](02-architecture.md)|
+|Q5 一线应用|[五案七问、D00 至 D42 逐日推演](engineering-field.md)|[07 追踪](07-matrix.md)|
+|Q6 四线如何协作|[05 AI Native 并行建设计划与估算](05-plan.md)|[04 验收与停止条件](04-evaluation.md)|
+
+**证据优先级。** 本次建设以本机 B、A、D 的静态证据为准。以下首次 Gate-0 属于历史记录，不代表本次重新核查远端部署。当前仍未放行实际集成。
 
 ## 首阶段架构核验
 
