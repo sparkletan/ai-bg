@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-NUT-06
 title: "问题五　王阿姨 42 天营养随访、复评和自主能力交付"
-version: "0.11"
+version: "0.12"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

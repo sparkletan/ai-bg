@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-RX-03
 title: "问题二　怎样建立能核对医嘱、实际用药与依从性的个人记录"
-version: "0.11"
+version: "0.12"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

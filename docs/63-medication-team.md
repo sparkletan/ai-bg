@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-RX-06
 title: "问题五　健康管理师、药师和医生如何把同一件事接到底"
-version: "0.11"
+version: "0.12"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

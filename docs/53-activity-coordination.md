@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-EX-05
 title: "问题四　运动怎样与进食、用药、睡眠、情志及监测协同"
-version: "0.11"
+version: "0.12"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

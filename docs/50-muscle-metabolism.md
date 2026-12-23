@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-EX-02
 title: "问题一　骨骼肌如何参与糖代谢与胰岛素敏感性变化"
-version: "0.11"
+version: "0.12"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

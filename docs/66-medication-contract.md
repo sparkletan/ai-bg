@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-RX-09
 title: "用药协同的知识、推理与验证规则"
-version: "0.11"
+version: "0.12"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-EX-03
 title: "问题二　远程识别活动风险与线下评估骨骼肌功能"
-version: "0.11"
+version: "0.12"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-MET-04
 title: "个体代谢反馈模型怎样计算、比较和更新"
-version: "0.11"
+version: "0.12"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

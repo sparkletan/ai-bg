@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-MET-02
 title: "代谢能量轴怎样指导信息采集、解释与反证"
-version: "0.11"
+version: "0.12"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

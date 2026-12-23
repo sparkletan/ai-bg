@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-RX-02
 title: "问题一　药物怎样改变代谢能量轴和家庭生活中的风险"
-version: "0.11"
+version: "0.12"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-MET-06
 title: "从一条反馈到下一次 369+N 行动"
-version: "0.11"
+version: "0.12"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23
