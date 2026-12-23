@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-SL-05
 title: "问题四　怎样把一天的作息、餐药、运动和情志放在一起"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

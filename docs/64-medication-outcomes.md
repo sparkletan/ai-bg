@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-RX-07
 title: "问题六　怎样评价生活方式改变、血糖变化与实际治疗负担"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

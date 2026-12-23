@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-SL-04
 title: "问题三　怎样从一句“睡不好”分清风险与下一问"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

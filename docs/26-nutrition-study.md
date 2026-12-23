@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-NUT-01
 title: "HCN 老年二型糖尿病个体营养需求评估与主食精准管理体系研究"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

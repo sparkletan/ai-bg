@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-SL-03
 title: "问题二　从不寐、夜尿和疲乏辨析起居与情志"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-RX-04
 title: "问题三　餐药错位、运动与低血糖风险怎样共同处理"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

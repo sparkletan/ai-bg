@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-SL-01
 title: "HCN 老年二型糖尿病睡眠节律、情志调节与神经内分泌代谢协同干预体系研究"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

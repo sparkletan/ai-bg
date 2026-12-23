@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-KE-03
 title: "王阿姨 42 天 · 十类专业知识的人机协同推演"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

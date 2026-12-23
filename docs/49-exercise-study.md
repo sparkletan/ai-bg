@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-EX-01
 title: "HCN 老年二型糖尿病运动处方协同、骨骼肌代谢与个体化运动干预体系研究"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

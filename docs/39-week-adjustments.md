@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-MEAL-07
 title: "问题六　王阿姨 42 天服务中的反馈和下一餐调整"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

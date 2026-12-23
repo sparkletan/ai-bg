@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-PM-00
 title: "HCN 369+N 专业知识工程与 AI 专业推理工作流研究"
-version: "0.12"
+version: "0.13"
 date: 2026-12-22
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23
@@ -15,15 +15,21 @@ source_refs: "docs/06-review.md"
 
 # HCN 369+N 专业知识工程与 AI 专业推理工作流研究
 
-**V0.12 · 2026-12-23 · 产品与架构规划，实施未启动**
+**V0.13 · 2026-12-23 · 产品与架构规划，实施未启动**
 
 [进入规划目录](docs/README.md)　·　[产品需求书](docs/01-prd.md)　·　[总体架构](docs/02-architecture.md)　·　[人机协同计划](docs/05-plan.md)
 
 AI-BG 面向健康管理师及其协作专业岗。产品要帮助他们在每次服务中判断还缺哪项事实、为什么要问、何时应暂停、谁来接手、怎样知道长者实际做到了什么。十类知识、六维选择、专业审签和独立评测共同支撑一个人的持续服务。王阿姨的 42 天合成案例用于解释和验收。
 
-**王阿姨更容易睡回去了，为什么还要追问白天的事？** 第二周难再睡从五晚降到两至三晚，她和女儿视频时因困中断仍有四次。团队保留她愿意的晚间选择，继续查白天困倦和呼吸问题。第 40 天她在聚会时自己选饮品。到第 42 天，仍要把厨房乏力和夜间排尿交给医生。
+**本轮讨论一位老人同一天面对多个问题，团队怎样决定优先事项。** 第 35 天，睡眠团队处理漏气，原门诊接持续乏力和排尿，中西医结合医师回应方药及经穴咨询。王阿姨当天可以不增加任何练习。第 40 天，她在来客时自己选饮品，累了就歇。这个进步和医学问题的去向分开验收。
 
-**[王阿姨 42 天推演](docs/74-sleep-42d.md)** · [睡眠节律与情志研究](docs/67-sleep-study.md) · [自主能力培养](docs/72-self-management.md) · [反馈与复评](docs/73-sleep-feedback.md) · [睡眠推理与验收](docs/75-sleep-contract.md)
+**[王阿姨逐节点推演](docs/83-decision-42d.md)** · [多维协同与自主能力研究](docs/76-decision-study.md) · [多目标决策引擎](docs/82-decision-engine.md) · [协同决策验证](docs/84-decision-validation.md)
+
+[干预优先次序](docs/77-priorities.md) · [多症状共同机制](docs/78-shared-mechanisms.md) · [六维协同](docs/79-six-dimensions.md) · [42 天动态计划](docs/80-adaptive-plan.md) · [自主健康管理能力](docs/81-autonomy.md)
+
+**睡眠专题。** 王阿姨更容易睡回去了，为什么还要追问白天的事？ 第二周难再睡从五晚降到两至三晚，她和女儿视频时因困中断仍有四次。团队保留她愿意的晚间选择，继续查白天困倦和呼吸问题。第 40 天她在聚会时自己选饮品。到第 42 天，仍要把厨房乏力和夜间排尿交给医生。
+
+[王阿姨 42 天睡眠推演](docs/74-sleep-42d.md) · [睡眠节律与情志研究](docs/67-sleep-study.md) · [自主能力培养](docs/72-self-management.md) · [反馈与复评](docs/73-sleep-feedback.md) · [睡眠推理与验收](docs/75-sleep-contract.md)
 
 [神经内分泌与代谢](docs/68-sleep-metabolism.md) · [中医辨析与情志](docs/69-sleep-tcm.md) · [风险与评估](docs/70-sleep-assessment.md) · [五维生活协同](docs/71-sleep-coordination.md)
 

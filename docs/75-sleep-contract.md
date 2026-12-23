@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-SL-09
 title: "睡眠与情志的知识、推理、计算和验收契约"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

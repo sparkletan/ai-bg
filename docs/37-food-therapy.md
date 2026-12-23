@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-MEAL-05
 title: "问题四　四诊、中医食养与家庭选择怎样改变菜单"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

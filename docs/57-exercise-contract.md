@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-EX-09
 title: "从王阿姨的一句话到一项可复核的运动决定"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

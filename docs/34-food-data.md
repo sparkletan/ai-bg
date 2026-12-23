@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-MEAL-02
 title: "问题一　从现有食材库到可核算的家庭配方"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-RX-08
 title: "王阿姨 42 天科学用药协同　从担心以后打针到学会带着问题复诊"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

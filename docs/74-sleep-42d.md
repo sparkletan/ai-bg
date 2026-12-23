@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-SL-08
 title: "王阿姨 42 天推演　从晚上老醒到能自己选择和求助"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

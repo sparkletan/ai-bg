@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-SL-02
 title: "问题一　睡眠、节律与压力怎样影响葡萄糖代谢"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

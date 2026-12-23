@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-MEAL-03
 title: "问题二　食物交换如何保住一顿饭和一整天"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

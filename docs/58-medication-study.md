@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-RX-01
 title: "HCN 老年二型糖尿病科学用药协同、药物代谢影响与生活方式干预安全体系研究"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

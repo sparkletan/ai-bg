@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-EX-08
 title: "王阿姨从想走一万步到知道何时停　42 天运动协同推演"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-KR-08
 title: "王阿姨早餐主食怎么管　从一碗粥到一日安排"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

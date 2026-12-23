@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-EX-06
 title: "问题五　怎样让一份运动意见在家里真正用得上"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

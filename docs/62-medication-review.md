@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-RX-05
 title: "问题四　哪些变化值得请医生重新评估治疗"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

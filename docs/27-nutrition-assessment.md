@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-NUT-02
 title: "问题一　怎样估计王阿姨的能量和营养需求"
-version: "0.12"
+version: "0.13"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23
