@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-KE-05
 title: "十库人机协同的验收、对照与持续更新方案"
-version: "0.7"
+version: "0.8"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

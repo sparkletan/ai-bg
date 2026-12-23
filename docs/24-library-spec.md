@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-KR-07
 title: "十库逐项表达、构图、规则与推理对照册"
-version: "0.7"
+version: "0.8"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

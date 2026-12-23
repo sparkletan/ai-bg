@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-KR-06
 title: "王阿姨 42 天一人一策推演与全程规则索引"
-version: "0.7"
+version: "0.8"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23
