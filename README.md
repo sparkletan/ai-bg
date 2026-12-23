@@ -10,7 +10,7 @@ owner: "产品经理"
 purpose: "范围与决策入口"
 status: "研究范围已冻结，目标规划待各责任方确认，实施未启动"
 source_of_truth: false
-source_refs: "a1e045e，docs/06-review.md F01、F02、F03"
+source_refs: "a1e045e，docs/06-review.md F01、F02、F03、F04"
 related_code: "本机静态证据见专业知识工程总体方案，未改代码"
 interfaces: "docs/interfaces.csv，拟议契约"
 ---
@@ -20,6 +20,12 @@ interfaces: "docs/interfaces.csv，拟议契约"
 **V0.13 研究范围已冻结。** 以 2026-12-23 的 `a1e045e` 为研究快照。已完成 Gate-0 首次只读调查。未启动开发、试验、数据接入或部署。
 
 [规划目录](docs/README.md) · [范围决定与证据](docs/06-review.md) · [产品需求](docs/01-prd.md) · [架构设计](docs/02-architecture.md) · [验证与决策](docs/04-evaluation.md)
+
+## 首批学术团队直接使用
+
+从[五组知识生产作业手册](docs/kd-handbook.md)领取医生、营养师、药师和健康管理师的分册与示例。[原件核对](docs/kd-evidence.md) · [可复制空表](docs/kd-forms.md) · [学员练习](docs/kd-exercises.md) · [讲师参考表](docs/kd-review.md)。
+
+本批拆为 15 个可单独审查的判断项，20 个关系组，30 道公开教学题。请按[AI Native 并行计划](docs/05-plan.md)的 15 项估算阅读资源情景。当前为教学稿，未启动执行或发布专业规则。
 
 ## 本轮决策入口
 
