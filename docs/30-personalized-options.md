@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-NUT-05
 title: "问题四　结合体质、消化、用药和生活条件制定一人一策"
-version: "0.9"
+version: "0.10"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

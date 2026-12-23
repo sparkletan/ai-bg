@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-MET-05
 title: "王阿姨 42 天逐日推演与个人状态变化"
-version: "0.9"
+version: "0.10"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

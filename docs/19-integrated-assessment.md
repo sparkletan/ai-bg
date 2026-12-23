@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-KR-02
 title: "四诊、辨体辨证与代谢能量轴的联合分析"
-version: "0.9"
+version: "0.10"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

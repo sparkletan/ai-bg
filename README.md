@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-PM-00
 title: "HCN 369+N 专业知识工程与 AI 专业推理工作流研究"
-version: "0.9"
+version: "0.10"
 date: 2026-12-22
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23
@@ -15,13 +15,19 @@ source_refs: "docs/06-review.md"
 
 # HCN 369+N 专业知识工程与 AI 专业推理工作流研究
 
-**V0.9 · 2026-12-23 · 产品与架构规划，实施未启动**
+**V0.10 · 2026-12-23 · 产品与架构规划，实施未启动**
 
 [进入规划目录](docs/README.md)　·　[产品需求书](docs/01-prd.md)　·　[总体架构](docs/02-architecture.md)　·　[人机协同计划](docs/05-plan.md)
 
 AI-BG 面向健康管理师及其协作专业岗。产品要帮助他们在每次服务中判断还缺哪项事实、为什么要问、何时应暂停、谁来接手、怎样知道长者实际做到了什么。十类知识、六维选择、专业审签和独立评测共同支撑一个人的持续服务。王阿姨的 42 天合成案例用于解释和验收。
 
-**本轮研究王阿姨吃下这顿饭后，团队能从后续资料知道什么。** 把饮食、运动、用药、睡眠、情志与血糖资料放回实际时间。第 28 天能确认两次有协助认份，第 34 天才能描述两次读数。仍然缺同治疗期不同做法的有效对照。
+**本轮研究王阿姨想每天走一万步时，团队怎样和她确定能做什么。** 原案只核定一次原有平走的分段替代。走到家一共 9 分钟，家里做饭仍会累。怎样判断能力、协调餐药和睡眠、记录实际恢复，决定了下一次能否改变安排。
+
+[运动研究总览](docs/49-exercise-study.md) · [骨骼肌代谢](docs/50-muscle-metabolism.md) · [肌力与功能评估](docs/51-function-assessment.md) · [活动选择](docs/52-activity-selection.md) · [餐药与运动协同](docs/53-activity-coordination.md)
+
+**[王阿姨 42 天运动推演](docs/56-exercise-42d.md)** · [家庭行动卡](docs/54-home-activity.md) · [动态复评](docs/55-exercise-feedback.md) · [运动推理与验收](docs/57-exercise-contract.md)
+
+**个人代谢反馈研究追踪一餐之后的变化。** 把饮食、运动、用药、睡眠、情志与血糖资料放回实际时间。第 28 天能确认两次有协助认份，第 34 天才能描述两次读数。仍然缺同治疗期不同做法的有效对照。
 
 [个体代谢反馈研究](docs/41-feedback-study.md) · [代谢能量轴](docs/42-metabolic-axis.md) · [一餐的证据](docs/43-meal-events.md) · [反馈模型](docs/44-response-model.md)
 

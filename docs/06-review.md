@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-PM-06
 title: "原方案审查与版本裁决"
-version: "0.9"
+version: "0.10"
 date: 2026-12-22
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23
@@ -17,7 +17,15 @@ source_refs: "V0.5 主分支 6558512，既有代码审查、公开规范及合�
 
 [规划目录](README.md) · [产品需求](01-prd.md) · [架构](02-architecture.md) · [实施估算](05-plan.md) · [审查依据](06-review.md)
 
-## 本次裁决　V0.9
+## 本次裁决　V0.10
+
+**优先验证运动意见能否安全落到家庭，且能在条件变化时停下来。** 继承主分支 c927a40。新增[运动处方协同研究](49-exercise-study.md)、[需求第 16 节](01-prd.md)、[架构第 15 节](02-architecture.md)和[运动专项评审](57-exercise-contract.md)。本轮不改 43 项需求、99 项验收和 139 项工作编号，不把新增细节视为既有工时已经覆盖。
+
+复核既有王阿姨逐节点推演、逐日台账和上版反馈模型。第 9 天平走在第 14 天得知，仪器回读在第 15 天。第 29 天只有一次原路分段，并无针对该次平走的餐后配对。反馈归属和病例服务方案 V5 与产品版本分开。新增[肌力测量例](51-function-assessment.md)、[独立家庭周](54-home-activity.md)和[八餐反例](55-exercise-feedback.md)只服务于方法审查。
+
+外部依据分别列在[骨骼肌机制](50-muscle-metabolism.md)、[功能评估](51-function-assessment.md)、[活动选择](52-activity-selection.md)和[餐药协同](53-activity-coordination.md)。指南的适用对象、久坐建议、评估路径和研究终点有差异。正式实施前由合作机构确认专业职责、安全规范、采用版本和个体适用范围。本次没有新增临床结论、正式处方或已执行的产品测试。
+
+## 历史裁决　V0.9
 
 **优先建立带时点和可比条件的个人状态记录。** 继承主分支 43c9bf1。以[个体反馈研究](41-feedback-study.md)、[产品第 15 节](01-prd.md)、[架构第 14 节](02-architecture.md)及[专项验收](48-feedback-contract.md)为本轮新增依据。现行框架名称按范围修订 M-c932eb55d602，业务权限与风险责任未扩大。
 

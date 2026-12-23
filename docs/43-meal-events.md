@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-MET-03
 title: "怎样把六类资料还原为同一顿饭的证据"
-version: "0.9"
+version: "0.10"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-MET-08
 title: "个体反馈的专业推理契约、研究评测与验收"
-version: "0.9"
+version: "0.10"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

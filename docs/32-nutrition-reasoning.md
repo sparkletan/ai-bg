@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-NUT-07
 title: "营养专业推理设计与五问验收"
-version: "0.9"
+version: "0.10"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

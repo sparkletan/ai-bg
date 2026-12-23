@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-MEAL-04
 title: "问题三　王阿姨的一周家庭膳食方案和采购单"
-version: "0.9"
+version: "0.10"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23
