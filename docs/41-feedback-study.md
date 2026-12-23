@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-MET-01
 title: "HCN 食物摄入、餐后血糖响应与个体代谢反馈模型研究"
-version: "0.10"
+version: "0.11"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

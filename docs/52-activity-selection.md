@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-EX-04
 title: "问题三　有氧、抗阻、日常家务和减少久坐分别怎样选"
-version: "0.10"
+version: "0.11"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

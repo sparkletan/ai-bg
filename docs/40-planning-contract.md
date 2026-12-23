@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-MEAL-08
 title: "家庭周餐的专业推理、计算契约与验收"
-version: "0.10"
+version: "0.11"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

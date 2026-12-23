@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-EX-07
 title: "问题六　怎样从一次活动更新个体代谢反馈并决定下一步"
-version: "0.10"
+version: "0.11"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

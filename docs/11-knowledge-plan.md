@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-KE-04
 title: "专业知识工程平台 AI 原生人机协同开发计划"
-version: "0.10"
+version: "0.11"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-NUT-04
 title: "问题三　从一碗粥、一锅饭还原家庭实际摄入"
-version: "0.10"
+version: "0.11"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

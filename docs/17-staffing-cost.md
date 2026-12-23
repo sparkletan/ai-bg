@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-WB-05
 title: "四岗配置、产能和 AI 原生投入估算"
-version: "0.10"
+version: "0.11"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

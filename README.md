@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-PM-00
 title: "HCN 369+N 专业知识工程与 AI 专业推理工作流研究"
-version: "0.10"
+version: "0.11"
 date: 2026-12-22
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23
@@ -15,13 +15,19 @@ source_refs: "docs/06-review.md"
 
 # HCN 369+N 专业知识工程与 AI 专业推理工作流研究
 
-**V0.10 · 2026-12-23 · 产品与架构规划，实施未启动**
+**V0.11 · 2026-12-23 · 产品与架构规划，实施未启动**
 
 [进入规划目录](docs/README.md)　·　[产品需求书](docs/01-prd.md)　·　[总体架构](docs/02-architecture.md)　·　[人机协同计划](docs/05-plan.md)
 
 AI-BG 面向健康管理师及其协作专业岗。产品要帮助他们在每次服务中判断还缺哪项事实、为什么要问、何时应暂停、谁来接手、怎样知道长者实际做到了什么。十类知识、六维选择、专业审签和独立评测共同支撑一个人的持续服务。王阿姨的 42 天合成案例用于解释和验收。
 
-**本轮研究王阿姨想每天走一万步时，团队怎样和她确定能做什么。** 原案只核定一次原有平走的分段替代。走到家一共 9 分钟，家里做饭仍会累。怎样判断能力、协调餐药和睡眠、记录实际恢复，决定了下一次能否改变安排。
+**本轮从“医生已经换了药单，家里的旧闹钟还在响”研究科学用药协同。** 王阿姨第 15 天现场处置和换单，第 16 天药师确认没有误服，第 17 天医生才同意有限恢复日常讨论。研究如何把餐药、活动、睡眠、情志和求助放在同一条时间线上。
+
+[科学用药协同总览](docs/58-medication-study.md) · [降糖药物与代谢](docs/59-medication-metabolism.md) · [个人用药记录](docs/60-medication-record.md) · [餐药与生活安全](docs/61-medication-safety.md) · [医生复评](docs/62-medication-review.md)
+
+**[王阿姨 42 天用药推演](docs/65-medication-42d.md)** · [三方协作](docs/63-medication-team.md) · [用药与生活效果评价](docs/64-medication-outcomes.md) · [用药推理与验收](docs/66-medication-contract.md)
+
+**运动研究从王阿姨提出每天走一万步开始。** 原案只核定一次原有平走的分段替代。走到家一共 9 分钟，家里做饭仍会累。怎样判断能力、协调餐药和睡眠、记录实际恢复，决定了下一次能否改变安排。
 
 [运动研究总览](docs/49-exercise-study.md) · [骨骼肌代谢](docs/50-muscle-metabolism.md) · [肌力与功能评估](docs/51-function-assessment.md) · [活动选择](docs/52-activity-selection.md) · [餐药与运动协同](docs/53-activity-coordination.md)
 

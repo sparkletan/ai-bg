@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-KR-05
 title: "专业推理分工、计算与形式化验证方案"
-version: "0.10"
+version: "0.11"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

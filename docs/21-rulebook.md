@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-KR-04
 title: "专业经验提炼、决策表与验证规则"
-version: "0.10"
+version: "0.11"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

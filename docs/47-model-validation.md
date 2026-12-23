@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-MET-07
 title: "独立教学试验　为什么把早餐分组后判断会反过来"
-version: "0.10"
+version: "0.11"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

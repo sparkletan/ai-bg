@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-WB-03
 title: "王阿姨 42 天服务中的四岗知识生产与会审推演"
-version: "0.10"
+version: "0.11"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23
