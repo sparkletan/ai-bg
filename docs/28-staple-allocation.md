@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-NUT-03
 title: "问题二　从全天碳水到每餐主食，怎样分配才有依据"
-version: "0.8"
+version: "0.9"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23

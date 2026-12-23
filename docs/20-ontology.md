@@ -1,7 +1,7 @@
 ---
 doc_id: AI-BG-KR-03
 title: "知识图谱本体、关系约束与查询设计"
-version: "0.8"
+version: "0.9"
 date: 2026-12-23
 updated: 2026-12-23
 evidence_cutoff: 2026-12-23
